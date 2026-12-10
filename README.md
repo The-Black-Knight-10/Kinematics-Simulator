@@ -1,1 +1,1 @@
-# Mechanics-Simulator
+# Kinematics-Simulator
